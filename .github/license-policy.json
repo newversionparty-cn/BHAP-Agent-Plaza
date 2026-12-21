@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "mode": "preserve",
+  "absent": [
+    "LICENSE",
+    "LICENSE.txt",
+    "LICENSE.md",
+    "COPYING"
+  ],
+  "protected": {
+    "NOTICE.md": "d74b597f16a3e869c3a9464853ff8a245094c64b4e75f05abbc4fa228afb651d",
+    "manifest/skills.json": "4860322b444d0adbd6bf6c8e8cc53fe6dece93b6eb906bd9815a2fd9dd5c7bab",
+    "dist/bhap-ehs.zip": "5a102ba11f1f2e4cd9644f144d91624200a23acf468cea34a15ea6fb6a425874",
+    "dist/ccdb.zip": "430e20a201257f31cf4dcd4ec66950213553e6dcc6bfa01c7b9686fa1e5b9c7c",
+    "dist/dashboard.zip": "c075759acd61deed00907310ba8425f29e34fb56ec835322df4c925b69aeb7b5",
+    "dist/docs-page.zip": "4b3c269b26d7c8c00de3385e27ffccf141abcf74ba0acd3b7d1958348474d36a",
+    "dist/finance-report.zip": "1057c612e15b2760540d541b2ed8287b13c8849160ac8fd6132060119a5028ba",
+    "dist/guizang-ppt-skill.zip": "b6b429ec525c2641fcad8db3a122a460a23cc87175d326811db2f84b208a6ed3",
+    "dist/hainachuan-ppt.zip": "54e5fd55fccf99820f9329c83cec25bc76a121932757b75d1579e49880ad29a8",
+    "dist/lark-base.zip": "ee322d8fe13f06d1a5cf42aee0355e0ec9b6709258307f72069836bc22d33045",
+    "dist/lark-calendar.zip": "747d106006bf5d6b22e4847657cf98691b699289a87694fadb43324e9d8215f0",
+    "dist/lark-doc.zip": "5120795590e7eb211ad0c5022611f24439ce0a1ba031a5b2776b64fee75232ba",
+    "dist/lark-drive.zip": "b4db7b4fbab1a9b807eb8e744e1344723d90961f95b32402e42dd6e423bc347c",
+    "dist/lark-im.zip": "f9decd632f8bc2e78f6ff5cd41b2931f424ea67d959fda91adcfe17aab6ab6cc",
+    "dist/lark-minutes.zip": "0e911fda7d564014110314ff936515da91c27e69bea308b342be8b6cd40e5139",
+    "dist/lark-openapi-explorer.zip": "21aa818570f3bcbdfd0dd136ed802946aa605cfa82c42d279167ff8aca5dca94",
+    "dist/lark-sheets.zip": "cb92ce8f57bac5a87e89ce498ee7c1b62628df54536b24b5c978c61f46bebccb",
+    "dist/lark-slides.zip": "040e2850e940ba10842993b60960f042fbf87a3c799b3ba9cd2911e6376aeb5a",
+    "dist/lark-task.zip": "a42cd5fde3c89f55d82ae3c68607f75bdb50d71533d3454222320a2aaaadae6c",
+    "dist/plugin-creator.zip": "609e6a47b4d00b7baacd9f619b804673f2691ce13a154b0989947764dc3b19cd",
+    "dist/ppt-master.zip": "b173f4c6f9c5cd526223046104151576f4dd159f4ac1ef4720b4d119ea3748e9",
+    "dist/skill-creator.zip": "0e260a90debb5f7f9b61cf26c6d27576b991a008091c88f8f87ca4e6071b600c",
+    "dist/subagent-driven-development.zip": "59c97cbd1ee3bd6ba8dab07f0963317bda851bfcece77f06484cfe32ecfbbfca",
+    "dist/systematic-debugging.zip": "d5c63bb347da1c68ff5d3340a8181d62ee3251b6030a9e3593998039f1762ba1",
+    "dist/test-driven-development.zip": "e18e88ce7e999cada3b8fb2bedce85519bddb1736f905bf3ea5c3279b7dbf2c4",
+    "dist/web-access.zip": "cd945cca9766aab4e6fbb5c11831e4abe3a1124489a45b7b3212a483f6a9bf62",
+    "dist/web-prototype.zip": "161003bc0b639fc0ac96c425e8e5f758415aba502e806daaba554e217880daff",
+    "dist/wind-find-finance-skill.zip": "99e4f9fada23327640495884203457dc1310c5905eb3758eceb5e4160a50cbf4",
+    "dist/wind-mcp-skill.zip": "910c6069ab5ee2f7dbf7b71443671e45f22804ce135c97667381da687e4d53ea",
+    "dist/writing-plans.zip": "a363f5994da35e3508db5684cd114212c71db34892d33ba2718161b857b9926c"
+  }
+}
