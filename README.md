@@ -1,6 +1,6 @@
 # BHAP-Agent-Plaza
 
-[中文版本](README.zh-CN.md)
+[中文版本](README.zh-CN.md) · [MITNC-1.0 · Original catalog work only](LICENSE-SCOPE.md) · [Skill notices](NOTICE.md)
 
 **BHAP-Agent-Plaza** is the public entry point for the **Hainachuan Agent Skill Library**. It is built for two readers:
 
