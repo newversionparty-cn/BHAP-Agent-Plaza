@@ -788,7 +788,7 @@ function renderEnglish(items) {
   const s = stats(items);
   return `# BHAP-Agent-Plaza
 
-[中文版本](README.zh-CN.md)
+[中文版本](README.zh-CN.md) · [MITNC-1.0 · Original catalog work only](LICENSE-SCOPE.md) · [Skill notices](NOTICE.md)
 
 **BHAP-Agent-Plaza** is the public entry point for the **Hainachuan Agent Skill Library**. It is built for two readers:
 
@@ -886,7 +886,7 @@ function renderChinese(items) {
   const s = stats(items);
   return `# BHAP-Agent-Plaza
 
-[English version](README.md)
+[English version](README.md) · [MITNC-1.0 · 仅适用于自有目录内容](LICENSE-SCOPE.md) · [收录技能的许可说明](NOTICE.md)
 
 **BHAP-Agent-Plaza** 是 **海纳川智能体技能库** 的公开入口。它同时服务两类读者：
 
